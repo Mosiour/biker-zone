@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biker Zone|Ultimate Motorcycle</title>
+    <link rel="shortcut icon" href="./images/others/feature-bike.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- tailwind and daisy ui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.2.1/dist/full.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google font Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- tailwind custom classes -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        'bike-primary': '#E76F51',
+                        'bike-primary-bg': 'rgba(231, 111, 81, 0.10)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- custom styles -->
+    <style>
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="font-poppins">
+    <header class="md:container md:mx-auto">
+        <nav>
+            <div class="navbar bg-base-100">
+                <div class="flex-1">
+                    <div class="dropdown">
+                        <label tabindex="0" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </label>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 text-base shadow bg-base-100 rounded-box w-52">
+                            <li><a>Home</a></li>
+                            <li><a>Shop</a></li>
+                            <li><a>News</a></li>
+                            <li><a>Contact</a></li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost normal-case text-xl lg:text-4xl">Biker Zone</a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu text-base menu-horizontal px-1">
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="">
+                    <a class="btn bg-bike-primary text-white">Login</a>
+                </div>
+            </div>
+        </nav>
+        <!-- slider or carousel -->
+        <div class="carousel w-full lg:h-[550px] bg-bike-primary-bg">
+            <!-- slide 1 -->
+            <div id="slide1" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row gap-20 p-4 lg:p-24">
+                    <div class="space-y-7 flex-1">
+                        <h2 class="text-2xl lg:text-6xl font-bold">
+                            Ride-on R15 V4
+                            <br>
+                            with Smile
+                        </h2>
+                        <p>
+                            R15 V4 is the latest version of the popular Yamaha R15 series, known for its sporty design and performance. It features a 155cc liquid-cooled engine, advanced aerodynamics, and modern technology, making it a great choice for riders looking for a stylish and powerful motorcycle.
+                        </p>
+                        <button class="btn bg-bike-primary text-white">Purchase</button>
+                    </div>
+                    <div class="flex-1">
+                        <img src="/images/slider/bike1.png" class="w-[400px]" />
+                    </div>
+                </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide4" class="btn btn-circle">❮</a>
+                    <a href="#slide2" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <!-- slide 2 -->
+            <div id="slide2" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row gap-20 p-4 lg:p-24">
+                    <div class="space-y-7 flex-1">
+                        <h2 class="text-2xl lg:text-6xl font-bold">
+                            Ride-on R15 V4
+                            <br>
+                            with Smile
+                        </h2>
+                        <p>
+                            R15 V4 is the latest version of the popular Yamaha R15 series, known for its sporty design and performance. It features a 155cc liquid-cooled engine, advanced aerodynamics, and modern technology, making it a great choice for riders looking for a stylish and powerful motorcycle.
+                        </p>
+                        <button class="btn bg-bike-primary text-white">Purchase</button>
+                    </div>
+                    <div class="flex-1">
+                        <img src="/images/slider/bike2.png" class="w-[400px]" />
+                    </div>
+                </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide1" class="btn btn-circle">❮</a>
+                    <a href="#slide3" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide3" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row gap-20 p-4 lg:p-24">
+                    <div class="space-y-7 flex-1">
+                        <h2 class="text-2xl lg:text-6xl font-bold">
+                            Ride-on R15 V4
+                            <br>
+                            with Smile
+                        </h2>
+                        <p>
+                            R15 V4 is the latest version of the popular Yamaha R15 series, known for its sporty design and performance. It features a 155cc liquid-cooled engine, advanced aerodynamics, and modern technology, making it a great choice for riders looking for a stylish and powerful motorcycle.
+                        </p>
+                        <button class="btn bg-bike-primary text-white">Purchase</button>
+                    </div>
+                    <div class="flex-1">
+                        <img src="/images/slider/bike3.png" class="w-[400px]" />
+                    </div>
+                </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide2" class="btn btn-circle">❮</a>
+                    <a href="#slide4" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide4" class="carousel-item relative w-full">
+                <div class="flex flex-col lg:flex-row gap-20 p-4 lg:p-24">
+                    <div class="space-y-7 flex-1">
+                        <h2 class="text-2xl lg:text-6xl font-bold">
+                            Ride-on R15 V4
+                            <br>
+                            with Smile
+                        </h2>
+                        <p>
+                            R15 V4 is the latest version of the popular Yamaha R15 series, known for its sporty design and performance. It features a 155cc liquid-cooled engine, advanced aerodynamics, and modern technology, making it a great choice for riders looking for a stylish and powerful motorcycle.
+                        </p>
+                        <button class="btn bg-bike-primary text-white">Purchase</button>
+                    </div>
+                    <div class="flex-1">
+                        <img src="/images/slider/bike4.png" class="w-[400px]" />
+                    </div>
+                </div>
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide3" class="btn btn-circle">❮</a>
+                    <a href="#slide1" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="md:container md:mx-auto">
+        <!-- featured bike -->
+        <section>
+
+        </section>
+        <section class="text-center mt-16">
+        <h1 class="text-5xl mb-5 font-semibold text-center">Fetured Bikes In This Year</h1>
+        <p class="text-3xl text-bike-primary mb-10 font-semibold text-center">Best bike collection</p>
+        <!-- <hr class="w-25 mx-auto border-orange-100"> -->
+        <div class="items-center grid grid-cols-3 ml-20 gap-30">
+            <div class="col">
+                <img class="hover:scale-105 transition duration-300 cursor-pointer" src="./images/others/feature-bike.png" alt="">
+            </div>
+            <div class="">
+                <img class="hover:scale-105 transition duration-300 cursor-pointer" src="./images/others/feature-bike.png" alt="">
+            </div>
+            <div class="col">
+                <img class="hover:scale-105 transition duration-300 cursor-pointer" src="./images/others/feature-bike.png" alt="">
+            </div>
+        </div>
+        
+        <!-- <div class="flex justify-center items-center gap-15">
+            <img src="./images/others/feature-bike.png" class="w-72 hover:scale-105 transition duration-300">
+            <img src="./images/others/feature-bike.png" class="w-50 hover:scale-105 transition duration-300">
+            <img src="./images/others/feature-bike.png" class="w-72 hover:scale-105 transition duration-300">
+        </div> -->
+        </section>
+        <!-- latest bikes -->
+        <section class="my-24">
+            <h3 class="text-5xl mb-12 font-semibold text-center">Latest Bikes</h3>
+            <div class="grid gap-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <!-- first card -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="/images/others/latest1.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">Ducati XDIAVEL S-73</h2>
+                        <p>Ducati XDIAVEL S-73 is a powerful and stylish motorcycle that combines the best of Italian design and engineering.</p>
+                        <div class="card-actions">
+                            <button class="btn text-white bg-bike-primary uppercase">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- second card -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="/images/others/latest2.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">Ducati XDIAVEL S-73</h2>
+                        <p>Ducati XDIAVEL S-73 is a powerful and stylish motorcycle that combines the best of Italian design and engineering.</p>
+                        <div class="card-actions">
+                            <button class="btn text-white bg-bike-primary uppercase">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- third card -->
+                <div class="card bg-base-100 shadow-xl">
+                    <figure><img src="/images/others/latest3.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-3xl">Ducati XDIAVEL S-73</h2>
+                        <p>Ducati XDIAVEL S-73 is a powerful and stylish motorcycle that combines the best of Italian design and engineering.</p>
+                        <div class="card-actions">
+                            <button class="btn text-white bg-bike-primary uppercase">Purchase</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- happy clients -->
+        <section class="my-24">
+            <h3 class="text-5xl mb-12 font-semibold text-center">Happy <span class="text-bike-primary">Clients Says</span></h3>
+            <div class="grid gap-10 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <!-- first review -->
+                <div class="card bg-base-100 p-9 border border-gray-400">
+                    <figure><img class="w-36" src="/images/others/user-1.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                    <p>This is the best bike I have ever owned. The performance and design are unmatched.</p>
+                        <div class="rating justify-center">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"  />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked/>
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                          </div>
+                      <div class="text-center space-y-4 mt-4">
+                        <h4 class="text-sm font-semibold text-info">Regina Miles</h4>
+                        <p>Banker</p>
+                      </div>
+                    </div>
+                  </div>
+                <!-- second review -->
+                <div class="card bg-base-100 p-9 border border-gray-400">
+                    <figure><img class="w-36" src="/images/others/user-2.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                      <p>This bike has exceeded my expectations in terms of performance and comfort. Highly recommended!</p>
+                        <div class="rating justify-center">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"  />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked/>
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                          </div>
+                      <div class="text-center space-y-4 mt-4">
+                        <h4 class="text-sm font-semibold text-info">Regina Miles</h4>
+                        <p>Banker</p>
+                      </div>
+                    </div>
+                  </div>
+                <!-- third review -->
+                <div class="card bg-base-100 p-9 border border-gray-400">
+                    <figure><img class="w-36" src="/images/others/user-3.png" alt="Shoes" /></figure>
+                    <div class="card-body">
+                      <p>This bike has many features that make it stand out from the competition.I am very satisfied with my purchase.</p>
+                        <div class="rating justify-center">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"  />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked/>
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+                          </div>
+                      <div class="text-center space-y-4 mt-4">
+                        <h4 class="text-sm font-semibold text-info">Regina Miles</h4>
+                        <p>Banker</p>
+                      </div>
+                    </div>
+                  </div>
+            </div>
+        </section>
+        <!-- FAQ -->
+        <section class="my-24">
+            <h3 class="text-5xl mb-12 font-semibold text-center">Frequently Asked  <span class="text-bike-primary">Questions</span></h3>
+            <div class="hero">
+                <div class="hero-content flex-col lg:gap-24 lg:flex-row">
+                  <img src="/images/others/faq.png" class="w-3/4 lg:max-w-sm rounded-lg shadow-2xl" />
+                  <div>
+                    <!-- first question -->
+                    <div class="collapse collapse-arrow ">
+                        <input type="radio" name="my-accordion-2" checked="checked" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            What are the most important things I should
+                            know about riding a bike?
+                        </div>
+                        <div class="collapse-content"> 
+                          <p>Safety First! Always obey the rules of the road. Obey all traffic signals, signs, and laws. Get in the mindset of “driving” your bike—not just “riding” your bike. This will help you be a more focused and legally compliant bike rider. </p>
+                        </div>
+                      </div>
+                      <div class="collapse collapse-arrow ">
+                        <input type="radio" name="my-accordion-2" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            How can I tell if my helmet is old and I need a new one?
+                        </div>
+                        <div class="collapse-content"> 
+                          <p>If your helmet is more than five years old, or if it has been in a crash, it's time for a new one.</p>
+                        </div>
+                      </div>
+                      <div class="collapse collapse-arrow ">
+                        <input type="radio" name="my-accordion-2" /> 
+                        <div class="collapse-title text-xl font-medium">
+                          What are the benefits of wearing protective gear while riding a bike?
+                        </div>
+                        <div class="collapse-content"> 
+                          <p>Wearing protective gear while riding a bike can help prevent serious injuries in the event of an accident. Helmets, for example, can reduce the risk of head injury by up to 85%.</p>
+                        </div>
+                      </div>
+                      <div class="collapse collapse-arrow ">
+                        <input type="radio" name="my-accordion-2" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            How can I improve my bike riding skills and become a safer rider?
+                        </div>
+                        <div class="collapse-content"> 
+                          <p>Practice regularly and consider taking a cycling safety course. Also, always wear appropriate protective gear and maintain your bike in good working condition.</p>
+                        </div>
+                      </div>
+                      <div class="collapse collapse-arrow ">
+                        <input type="radio" name="my-accordion-2" /> 
+                        <div class="collapse-title text-xl font-medium">
+                            What are some common mistakes that new bike riders make, and how can I avoid them?
+                        </div>
+                        <div class="collapse-content"> 
+                          <p>Some common mistakes include not checking the bike's condition before riding, not following traffic rules, and not wearing appropriate protective gear. To avoid these, always perform a quick safety check before each ride and stay alert while riding.</p>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+              </div>
+        </section>
+    </main>
+    <footer class="bg-slate-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-6 gap-10">
+
+    <!-- Left section -->
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-2 mb-4">
+        <!-- <div class="w-8 h-8 bg-indigo-500 rounded-full"></div> -->
+         <img src="./images/others/feature-bike.png" class="w-10 h-10" alt="" srcset="">
+        <span class="text-white font-semibold text-lg">Biker Zone</span>
+      </div>
+
+      <p class="text-sm leading-relaxed mb-6">
+        Biker Zone is your ultimate destination for all things motorcycle. We offer a wide range of bikes, accessories, and gear to suit every rider's needs. Whether you're a seasoned biker or just starting out, we have something for everyone. Join our community and experience the thrill of the ride with Biker Zone.
+      </p>
+
+      <!-- Social icons -->
+      <div class="flex gap-4 text-lg">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-github"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div>
+      <h3 class="text-white font-semibold mb-4">Solutions</h3>
+      <ul class="space-y-2">
+        <li>Marketing</li>
+        <li>Analytics</li>
+        <li>Automation</li>
+        <li>Commerce</li>
+        <li>Insights</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Support</h3>
+      <ul class="space-y-2">
+        <li>Submit ticket</li>
+        <li>Documentation</li>
+        <li>Guides</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Company</h3>
+      <ul class="space-y-2">
+        <li>About</li>
+        <li>Blog</li>
+        <li>Jobs</li>
+        <li>Press</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-semibold mb-4">Legal</h3>
+      <ul class="space-y-2">
+        <li>Terms of service</li>
+        <li>Privacy policy</li>
+        <li>License</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-6 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+      <p>© 2026 Biker Zone, Inc. All rights reserved.</p>
+      <p class="text-gray-500">Built with Tailwind CSS</p>
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>
